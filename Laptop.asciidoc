@@ -1,0 +1,9 @@
+I got a Laptop in 7th Sep 2020. It is *Samsung* Series 3 Notebook *NP355V5C-S06IN*. 4GB RAM, 1TB Storage, AMD Vision A6-4400 Dual Core.  
+
+I don't know about PC when I bought this. It came with Ubuntu 18.04. I learnt about how to make bootable USB. And installed *Linux Mint 20*, since it is <2.0GiB. I have 2GiB per day Internet plan. I don't have a Ethernet or WIFI. I used my Android Smartphone HotSpot. At this time I don't that I can download files with *Resume* option that will download the file from where it stopped before. I used USB Stick Writer from Ubuntu which came pre-installed.
+
+After using Linux Mint some days, I am became mad with it, since I am new to PC. I don't know anything about PC.
+
+At this time I wanted to install Windows. I thought only torrent files can be used to download files partially and can be resumed. I got a Windows 7 SP1 genuine copy torrent file. Downloaded it.
+
+Now comes the real problem. I have to write to USB. For installing WoeUSB, I have to update my LinuxMint to latest packages. But I don't want to do this because of Internet issues and it will erased after I Windows!. Finally I found *windows2usb* bash script with all dependencies in AppImage format. Finally, I made my Windows 7 bootable and installed successfully.
