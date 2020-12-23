@@ -1,6 +1,9 @@
 I got a Laptop in 7th Sep 2020. It is *Samsung* Series 3 Notebook *NP355V5C-S06IN*. 4GB RAM, 1TB Storage, AMD Vision A6-4400 Dual Core.  
 
+
 I don't know about PC when I bought this. It came with Ubuntu 18.04. I learnt about how to make bootable USB. And installed *Linux Mint 20*, since it is <2.0GiB. I have 2GiB per day Internet plan. I don't have a Ethernet or WIFI. I used my Android Smartphone HotSpot. At this time I don't that I can download files with *Resume* option that will download the file from where it stopped before. I used USB Stick Writer from Ubuntu which came pre-installed.
+
+'''
 
 After using Linux Mint some days, I am became mad with it, since I am new to PC. I don't know anything about PC.
 
@@ -10,10 +13,18 @@ Now comes the real problem. I have to write to USB. For installing WoeUSB, I hav
 
 Since I don't know about PC, I don't know about drivers and stuff in Windows. I don't have WLAN driver. I don't know that I have to install it. Without Internet what we can do? I have searched many things like Google and YouTube. Finally I have used USB Tethering from my Smartphone. Again because of Internet issues I don't have luck with Driver Installation applications. Then I used Driver Talent pro and installed only what I need first.
 
-After some days of usage I am comfortable with it somewhat. Now, I want to dual boot it with Linux Mint. This is another big deal for me. I learnt this from many guides, because I didn't clean installed Windows 7, it doesn't showed WindowsBootManager in LinuxInstaller. GRUB not came with scary manual partitioning as said in https://itsfoss.com/guide-install-linux-mint-16-dual-boot-windows/[here] _(because I am not clean installed Windows 7 as said above)_. I am very disappointed. After searching some other things, I found that I can install Windows 7 in GPT. Even after this too, I have to select it on every boot _(Maybe my Laptop is not compatible with Windows 7 bootloader)_. This time I installed it with GPT and Linux Dual boot went fine.
+'''
+
+After some days of usage I am comfortable with it somewhat. Now, I want to dual boot it with Linux Mint. This is another big deal for me. I learnt this from many guides, because I didn't clean installed Windows 7, it doesn't showed WindowsBootManager in LinuxInstaller. GRUB not came with scary manual partitioning as said in https://itsfoss.com/guide-install-linux-mint-16-dual-boot-windows/[here] _(because I am not clean installed Windows 7 as said above)_. I am very disappointed. After searching some other things, I found that I can install Windows 7 in GPT. Even after this too, I have to select it on every boot _(Maybe my Laptop is not compatible with Windows 7 bootloader)_. This time I installed it with GPT. With GPT _clean install_ too Windows 7 is not booting until I select it by tapping bootkey at every boot__(see https://superuser.com/questions/366570/computer-does-not-automatically-boot-from-the-hard-disk[here])__. Now Linux Installer showed me `WindowsBootManager` in installation. With this issue I had successfully Dual booted with Linux Mint.
+
+'''
 
 Now, I want to install Windows 10. My barrier this time is my USB Stick, which is only 4GB(3.7GiB). Windows 10 iso files will not fit in this _(I don't about lite versions at this point)_. I found a guide that I can able to clean install a windows version from another Windows version with Advanced Restart Menu as said in https://www.tenforums.com/tutorials/94479-clean-install-windows-10-without-dvd-usb-flash-drive.html[here]. The crazy thing here is Display Driver is not working🥺. Without it, I can't enjoy videos and decrease brightness and overall performance will suck. I returned to Windows 7.
 
+'''
+
 This time I want to know about how to know the exact OS that came pre-installed by OEM. My laptop doesn't have back sticker. I found that from Windows 8 onwards, product-key is embedded in BIOS. I found this https://github.com/Superfly-Inc/ShowKeyPlus/releases/tag/ShowkeyPlus[here] which reveals the Windows version to install. Now I installed Windows 8.1 and it is activated automatically after I have connected to Internet. But here is the the problem. In Windows 8 too, Display driver is not functioning, see https://answers.microsoft.com/en-us/windows/forum/windows_10-hardware-winpc/radeon-hd-7670m-graphic-drivers-not-supported-in/e6b3e48c-e507-45e4-b575-473d3388491f[here]. I don't know why OEM doesn't provide the drivers for Windows 8 which came pre-installed, but they have given those for Windows 7 and XP🤬 https://www.samsung.com/in/support/model/NP355V5C-S06IN/[see here]. Finally, I got rid of this shit and relaxed with Windows 7 and Linux Mint dual boot.
+
+'''
 
 Now, I want to update Windows 7. You know I have Internet issues, so I can't update again and again after every install _(When trying other os, I will clear windows 7, that's why again and again install)_. Without updates, there are so many bugs saying this .dll not found blah. I found a guide for this https://www.howtogeek.com/255435/how-to-update-windows-7-all-at-once-with-microsofts-convenience-rollup/[here]. With this I can able to update offline until I have that files.
