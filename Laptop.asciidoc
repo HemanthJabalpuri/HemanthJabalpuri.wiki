@@ -28,3 +28,7 @@ This time I want to know about how to know the exact OS that came pre-installed 
 '''
 
 Now, I want to update Windows 7. You know I have Internet issues, so I can't update again and again after every install _(When trying other os, I will clear windows 7, that's why again and again install)_. Without updates, there are so many bugs saying this .dll not found blah. I found a guide for this https://www.howtogeek.com/255435/how-to-update-windows-7-all-at-once-with-microsofts-convenience-rollup/[here]. With this I can able to update offline until I have that files.
+
+'''
+
+On 8th May 2022, my Laptop refused to turn on. I took it to Laptop Service Center and they estimated the repair at ₹3,500/- INR. I decided not to do it, since it already has many issues that may make more troublesome in future.
