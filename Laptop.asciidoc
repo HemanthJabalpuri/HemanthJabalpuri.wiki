@@ -32,3 +32,15 @@ Now, I want to update Windows 7. You know I have Internet issues, so I can't upd
 '''
 
 On 8th May 2022, my Laptop refused to turn on. I took it to Laptop Service Center and they estimated the repair at ₹3,500/- INR. I decided not to do it, since it already has many issues that may make more troublesome in future.
+
+'''
+
+After a few months, around November I tried turn ON Laptop by cleaning the RAM with eraser. Magically it worked!
+
+'''
+
+In the 1st week of June, I am learning disassembly and assembly of PCs and tried the same by using the YouTube video at https://www.youtube.com/watch?v=tSGw2XLbX7I[here]. After repeating the same many times, USB 2.0 ports cable got damaged😢. But, it is great to know the components inside the Laptop, like SATA 2.5 in, DDR3 SODIMM RAMs, Wireless NIC, SATA port for DVD writer, CPU Fan, etc.,
+
+'''
+
+On 5th June 2023, I want to install Windows 8.1 and troubleshoot display driver issue. With my previous experience I searched driver with VID and PID in Internet instead of relying on Driver apps and official AMD site. Luckily, I found the working driver in first shot https://www.driveridentifier.com/scan/amd-radeon-hd-7520g-driver/driver-detail/25D1A26669A3442ABE1FD78DD09FCC1A/1438396/17a431e20c88cbb580fb5b945675045a/1445384734/PCI-VEN_1002%26DEV_9990%26SUBSYS_C0DD144D[here].
