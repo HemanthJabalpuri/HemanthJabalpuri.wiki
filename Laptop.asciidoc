@@ -4,7 +4,10 @@ https://github.com/HemanthJabalpuri/HemanthJabalpuri/files/11654752/product-pdf.
 
 Some specs:
 
-* https://en.m.wikipedia.org/wiki/List_of_AMD_processors_with_3D_graphics#Comal:_%22Trinity%22_(2012)[AMD A6-4400M]
+* https://en.m.wikipedia.org/wiki/List_of_AMD_processors_with_3D_graphics#Comal:_%22Trinity%22_(2012)[AMD A6-4400M] - https://www.cpu-world.com/CPUs/Bulldozer/AMD-A6-Series%20A6-4400M.html[more]
+* Graphics
+** 512MB ATI AMD Radeon HD 7520G + 7670M Dual Graphics
+** 1024MB ATI AMD Radeon HD 7670M
 * QMLE4 LA-8863P BA59-03567A Motherboard
 * 2x USB 2.0, 2x USB 3.0, VGA, HDMI, SD Card Slot, RJ45, Audio Jack and Microphone Jack
 * 2.5in SATA, SATA DVD port, 2x DDR3 SODIMM slots
