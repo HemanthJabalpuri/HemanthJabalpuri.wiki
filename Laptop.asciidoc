@@ -4,7 +4,7 @@ https://github.com/HemanthJabalpuri/HemanthJabalpuri/files/11654752/product-pdf.
 
 Some specs:
 
-* https://web.archive.org/web/20140907095638/http://products.amd.com/en-us/NotebookAPUDetail.aspx?id=36[AMD A6-4400M]
+* https://en.m.wikipedia.org/wiki/List_of_AMD_processors_with_3D_graphics#Comal:_%22Trinity%22_(2012)[AMD A6-4400M]
 * QMLE4 LA-8863P BA59-03567A Motherboard
 * 2x USB 2.0, 2x USB 3.0, VGA, HDMI, SD Card Slot, RJ45, Audio Jack and Microphone Jack
 * 2.5in SATA
