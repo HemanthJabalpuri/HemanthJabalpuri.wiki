@@ -2,6 +2,14 @@ I got a Laptop in 7th Sep 2020. It is *Samsung* Series 3 Notebook *https://linux
 https://github.com/HemanthJabalpuri/HemanthJabalpuri/files/11654752/product-pdf.pdf[Full Specs], https://valid.x86.fr/jxizzb[CPU-Z].
   
 
+Some specs:
+
+* https://web.archive.org/web/20140907095638/http://products.amd.com/en-us/NotebookAPUDetail.aspx?id=36[AMD A6-4400M]
+* QMLE4 LA-8863P BA59-03567A Motherboard
+* 2x USB 2.0, 2x USB 3.0, VGA, HDMI, SD Card Slot, RJ45, Audio Jack and Microphone Jack
+* 2.5in SATA
+* SATA DVD port
+* 2x DDR3 SODIMM slots
 
 I don't know about PC when I bought this. It came with Ubuntu 18.04. I learnt about how to make bootable USB. And installed *Linux Mint 20*, since it is <2.0GiB. I have 2GiB per day Internet plan. I don't have a Ethernet or WIFI. I used my Android Smartphone HotSpot. At this time I don't know that I can download files with *Resume* option that will download the file from where it stopped before. I used USB Stick Writer from Ubuntu which came pre-installed.
 
