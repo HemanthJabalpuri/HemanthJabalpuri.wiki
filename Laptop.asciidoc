@@ -55,3 +55,7 @@ In the 1st week of June, I am learning disassembly and assembly of PCs and tried
 '''
 
 On 5th June 2023, I want to install Windows 8.1 and troubleshoot display driver issue. With my previous experience I searched driver with VID and PID in Internet instead of relying on Driver apps and official AMD site. Luckily, I found the working driver in first shot https://www.driveridentifier.com/scan/amd-radeon-hd-7520g-driver/driver-detail/25D1A26669A3442ABE1FD78DD09FCC1A/1438396/17a431e20c88cbb580fb5b945675045a/1445384734/PCI-VEN_1002%26DEV_9990%26SUBSYS_C0DD144D[here].
+
+'''
+
+On 7th March 2024, I updated the RAM from 4GB to 6GB. Let's see how Laptop works now. Here is the new https://linux-hardware.org/?probe=eb169c5969[probe].
