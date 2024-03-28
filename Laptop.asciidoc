@@ -59,3 +59,11 @@ On 5th June 2023, I want to install Windows 8.1 and troubleshoot display driver 
 '''
 
 On 7th March 2024, I updated the RAM from 4GB to 6GB. Let's see how Laptop works now. Here is the new https://linux-hardware.org/?probe=eb169c5969[probe].
+
+'''
+
+On 26th March, I got a MacBook Pro 13" Early 2015 Laptop. I am searching for it's reviews and found a reddit post at https://www.reddit.com/r/mac/s/JmGI3rDCkn[here]. I don't know that we can install Windows on Intel macs. I found that we can use "Bootcamp" application as stated in that reddit.
+
+Once you install, you have to update bootcamp software that is installed in Windows by searching "Apple Software Update". Also, to get natural scrolling like in macOS, we have to use command as stated in https://crizantlai.medium.com/how-to-reverse-bootcamp-windows-trackpad-scroll-direction-on-mac-c4c633ce4355[here].
+
+To activate Windows and Office, I used https://massgrave.dev[MAS].
